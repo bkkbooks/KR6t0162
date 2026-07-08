@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0162/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0162/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0162_001-T.yaml, hash: 'sha256:c76d4a5627c02e126d55dbccab1c373f5c42464216ae10cfa9becda828801f5e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0162_001-T.markers.yaml, hash: 'sha256:6e348f11ef6dd9c5c3117a745b5ef719479c803db28e52b08c9d2dc310fb5475'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 4827
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0162_T_001-0847c22.h.1
+    span:
+    - body
+    - 0
+    - 4827
+  label: 寶鏡鈔
+  type: section
+  level: 2
+metadata:
+  title: 寶鏡鈔
+  identifiers:
+    krp: KR6t0162
+    canon: T
+    vol: '77'
+    'no': '2456'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0162.xml
+  edition:
+    short: T
+hash: sha256:c3cc1b2c47ca123fd773107e6066cfd2f861321cf6fb13072379761c35ca3fe1

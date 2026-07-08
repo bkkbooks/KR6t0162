@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0162/v1
+canonical_location: https://kanripo.org/bkk/KR6t0162/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0162_001.yaml, hash: 'sha256:9337eaad2eca5734ac9efe384a1071bac976dd92ae1860239cce19523e129525'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0162_001.markers.yaml, hash: 'sha256:a52448a09ef676f0b7049d78cfbb76cece454e419b55643bc0e5bf045575b0de'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 4827
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0162_T_001-0847c22.h.1
+    span:
+    - body
+    - 0
+    - 4827
+  label: 寶鏡鈔
+  type: section
+  level: 2
+metadata:
+  title: 寶鏡鈔
+  identifiers:
+    krp: KR6t0162
+    canon: T
+    vol: '77'
+    'no': '2456'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0162.xml
+  edition:
+    short: bkk
+hash: sha256:14382ef8f0dbea2d2e806cad270f472fbb2330c2a89c027beeb7f8fc0bba60d2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
